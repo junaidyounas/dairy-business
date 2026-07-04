@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "about": "من نحن",
+    "contact": "تواصل"
+  },
+  "cta": {
+    "whatsapp": "اطلب عبر واتساب",
+    "call": "اتصل بنا",
+    "viewMap": "عرض على الخريطة",
+    "learnMore": "اعرف المزيد",
+    "viewAllProducts": "عرض جميع المنتجات",
+    "sendMessage": "إرسال رسالة",
+    "contactUs": "تواصل معنا"
+  },
+  "sections": {
+    "categories": "أقسامنا",
+    "categoriesSubtitle": "كل ما تحتاجونه لوجبات طازجة ومغذية",
+    "featuredProducts": "منتجات مميزة",
+    "featuredProductsSubtitle": "مختاراتنا — اطلب عبر واتساب",
+    "whyChooseUs": "لماذا نحن",
+    "whyChooseUsSubtitle": "جودة ونضارة يمكنكم الوثوق بها",
+    "aboutPreview": "من نحن",
+    "reviews": "آراء العملاء",
+    "reviewsSubtitle": "موثوق من مجتمعنا",
+    "faq": "الأسئلة الشائعة",
+    "contactCta": "جاهز للطلب؟",
+    "contactCtaSubtitle": "راسلونا على واتساب أو زورونا في شارع اللقطة"
+  },
+  "products": {
+    "pageTitle": "منتجاتنا",
+    "pageSubtitle": "ألبان طازجة، جبن ماعز، دواجن، لحوم واحتياجات يومية",
+    "orderNote": "اطلب عبر واتساب"
+  },
+  "about": {
+    "pageTitle": "من نحن",
+    "pageSubtitle": "متجركم الغذائي في الحي — الدوحة"
+  },
+  "contact": {
+    "pageTitle": "تواصل معنا",
+    "pageSubtitle": "زورونا، اتصلوا، أو راسلونا على واتساب",
+    "formName": "اسمك",
+    "formMessage": "رسالتك",
+    "formProduct": "المنتج المطلوب (اختياري)",
+    "formSubmit": "إرسال الاستفسار",
+    "formSuccess": "شكراً! سنتواصل معكم قريباً.",
+    "formSuccessNote": "لخدمة أسرع، راسلونا مباشرة على واتساب.",
+    "hours": "ساعات العمل",
+    "location": "الموقع",
+    "phone": "الهاتف",
+    "getDirections": "الحصول على الاتجاهات"
+  },
+  "footer": {
+    "rights": "جميع الحقوق محفوظة.",
+    "quickLinks": "روابط سريعة"
+  },
+  "language": {
+    "switchTo": "English",
+    "current": "العربية"
+  }
+}

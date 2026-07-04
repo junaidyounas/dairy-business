@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "Order on WhatsApp",
+    "call": "Call Us",
+    "viewMap": "View on Map",
+    "learnMore": "Learn More",
+    "viewAllProducts": "View All Products",
+    "sendMessage": "Send Message",
+    "contactUs": "Contact Us"
+  },
+  "sections": {
+    "categories": "Our Categories",
+    "categoriesSubtitle": "Everything you need for fresh, wholesome meals",
+    "featuredProducts": "Featured Products",
+    "featuredProductsSubtitle": "Hand-picked favorites — order via WhatsApp",
+    "whyChooseUs": "Why Choose Us",
+    "whyChooseUsSubtitle": "Quality and freshness you can trust",
+    "aboutPreview": "About Us",
+    "reviews": "Customer Reviews",
+    "reviewsSubtitle": "Trusted by our community",
+    "faq": "Frequently Asked Questions",
+    "contactCta": "Ready to Order?",
+    "contactCtaSubtitle": "Message us on WhatsApp or visit our store on Al Luqta St"
+  },
+  "products": {
+    "pageTitle": "Our Products",
+    "pageSubtitle": "Fresh dairy, goat cheese, poultry, meat & everyday essentials",
+    "orderNote": "Order via WhatsApp"
+  },
+  "about": {
+    "pageTitle": "About Us",
+    "pageSubtitle": "Your neighborhood food store in Doha"
+  },
+  "contact": {
+    "pageTitle": "Contact Us",
+    "pageSubtitle": "Visit us, call, or message on WhatsApp",
+    "formName": "Your Name",
+    "formMessage": "Your Message",
+    "formProduct": "Product Interest (optional)",
+    "formSubmit": "Send Inquiry",
+    "formSuccess": "Thank you! We will get back to you soon.",
+    "formSuccessNote": "For faster service, message us directly on WhatsApp.",
+    "hours": "Store Hours",
+    "location": "Location",
+    "phone": "Phone",
+    "getDirections": "Get Directions"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "quickLinks": "Quick Links"
+  },
+  "language": {
+    "switchTo": "العربية",
+    "current": "English"
+  }
+}
